@@ -54,4 +54,4 @@ Windows 用户如果收到「热更新」提示，点「立即更新」只下 1 
 
 ---
 
-**国内下载慢？** 用 [123 云盘备用链接](https://1823117179.share.123pan.cn/123pan/Z3Dwjv-FInp3)。
+历史版本说明。请前往[百度网盘下载最新版](https://pan.baidu.com/s/1JUylQJjydfey-LpyWQv4MQ?pwd=8888)（提取码 8888），新版校验值见[官网](https://ai.ybdcch.com/download/)。

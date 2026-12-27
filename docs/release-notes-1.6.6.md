@@ -20,7 +20,7 @@
 | macOS · Apple 芯片（M1 / M2 / M3 / M4） | `AI短剧-1.6.6-arm64.dmg` | `c25ac8e70477ed07f94b8f45003d5717c4da146c6a59d72b4a472db0364c74d5` |
 | macOS · Intel 芯片 | `AI短剧-1.6.6.dmg` | `ff97dbc1c50e40182894e48c51dd7d74fe54c8b6e706cb9dae01a10a95548583` |
 
-三个包都在同一个 [123 云盘分享页](https://1823117179.share.123pan.cn/123pan/Z3Dwjv-FInp3) 里，不用注册、不用提取码。
+历史版本说明。请前往[百度网盘下载最新版](https://pan.baidu.com/s/1JUylQJjydfey-LpyWQv4MQ?pwd=8888)（提取码 8888），新版校验值见[官网](https://ai.ybdcch.com/download/)。
 
 不知道自己是哪种 Mac：左上角苹果菜单 →「关于本机」，「芯片」那一行写着 Apple M 开头的就选 arm64，写着 Intel 的就选另一个。
 
